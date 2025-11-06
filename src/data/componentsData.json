@@ -1,0 +1,607 @@
+[
+  {
+    "id": "resistor",
+    "name": "Resistor",
+    "short": "Limits current and drops voltage in a circuit.",
+    "image": "/images/resistor.jpeg",
+    "symbol": "/images/resistor_symbol.jpeg",
+    "working": "A resistor opposes the flow of electric current, converting electrical energy to heat according to Ohm's law (V = I * R).",
+    "applications": [
+      "Voltage division",
+      "Current limiting",
+      "Biasing circuits"
+    ],
+    "specs": [
+      "Ohm's law behavior",
+      "Available in many resistance values",
+      "Power rating varies"
+    ],
+    "quiz": [
+      {
+        "q": "What is unit of resistance?",
+        "choices": [
+          "Ohm",
+          "Volt",
+          "Ampere",
+          "Watt"
+        ],
+        "answer": "Ohm"
+      },
+      {
+        "q": "Resistors are commonly used to:",
+        "choices": [
+          "Limit current",
+          "Generate power",
+          "Store charge",
+          "Emit light"
+        ],
+        "answer": "Limit current"
+      }
+    ]
+  },
+  {
+    "id": "capacitor",
+    "name": "Capacitor",
+    "short": "Stores electrical energy in an electric field.",
+    "image": "/images/capacitor.jpeg",
+    "symbol": "/images/capacitor_symbol.jpeg",
+    "working": "A capacitor stores energy by holding opposite charges on two conductive plates separated by an insulator (dielectric).",
+    "applications": [
+      "Filtering",
+      "Energy storage",
+      "Timing circuits"
+    ],
+    "specs": [
+      "Capacitance in Farads",
+      "Voltage rating",
+      "Polarity for electrolytic types"
+    ],
+    "quiz": [
+      {
+        "q": "Unit of capacitance is:",
+        "choices": [
+          "Farad",
+          "Ohm",
+          "Henry",
+          "Tesla"
+        ],
+        "answer": "Farad"
+      },
+      {
+        "q": "Capacitors are used for:",
+        "choices": [
+          "Filtering signals",
+          "Generating heat",
+          "Measuring current",
+          "Acting as antenna"
+        ],
+        "answer": "Filtering signals"
+      }
+    ]
+  },
+  {
+    "id": "diode",
+    "name": "Diode",
+    "short": "Allows current to flow in one direction only.",
+    "image": "/images/diode.jpeg",
+    "symbol": "/images/diode_symbol.jpeg",
+    "working": "A diode conducts when forward biased and blocks current when reverse biased. Semiconductor PN-junctions create this behavior.",
+    "applications": [
+      "Rectification",
+      "Clipping",
+      "Protection circuits"
+    ],
+    "specs": [
+      "Forward voltage drop",
+      "Reverse breakdown voltage",
+      "Max current"
+    ],
+    "quiz": [
+      {
+        "q": "A diode allows current flow:",
+        "choices": [
+          "One direction",
+          "Both directions",
+          "No direction",
+          "Alternate"
+        ],
+        "answer": "One direction"
+      },
+      {
+        "q": "Diodes are used for:",
+        "choices": [
+          "Rectification",
+          "Amplifying signals",
+          "Storing data",
+          "Cooling"
+        ],
+        "answer": "Rectification"
+      }
+    ]
+  },
+  {
+    "id": "led",
+    "name": "LED",
+    "short": "Light-emitting diode \u2014 emits light when current flows.",
+    "image": "/images/led.jpeg",
+    "symbol": "/images/led_symbol.jpeg",
+    "working": "LEDs emit photons when electrons recombine with holes in a semiconductor, producing visible light.",
+    "applications": [
+      "Indicator lights",
+      "Lighting",
+      "Displays"
+    ],
+    "specs": [
+      "Forward voltage",
+      "Luminous intensity",
+      "Color/wavelength"
+    ],
+    "quiz": [
+      {
+        "q": "LED stands for:",
+        "choices": [
+          "Light-emitting diode",
+          "Low-energy diode",
+          "Light electrical device",
+          "Laser-emitting diode"
+        ],
+        "answer": "Light-emitting diode"
+      },
+      {
+        "q": "LEDs produce:",
+        "choices": [
+          "Light",
+          "Sound",
+          "Heat only",
+          "Magnetism"
+        ],
+        "answer": "Light"
+      }
+    ]
+  },
+
+
+
+  {
+    "id": "transistor",
+    "name": "Transistor",
+    "short": "Acts as a switch or amplifier in circuits.",
+    "image": "/images/transistor.jpeg",
+    "symbol": "/images/transistor_symbol.jpeg",
+    "working": "A transistor controls current flow between collector and emitter based on the base current. It can amplify or switch signals.",
+    "applications": ["Amplifiers", "Switching", "Oscillators"],
+    "specs": ["Type: NPN/PNP", "Gain (β)", "Collector current rating"],
+    "quiz": [
+      {
+        "q": "A transistor can be used as:",
+        "choices": ["Amplifier", "Resistor", "Capacitor", "Inductor"],
+        "answer": "Amplifier"
+      },
+      {
+        "q": "The three terminals of a transistor are:",
+        "choices": ["Base, Collector, Emitter", "Anode, Cathode, Gate", "Source, Drain, Gate", "Input, Output, Ground"],
+        "answer": "Base, Collector, Emitter"
+      }
+    ]
+  },
+  {
+    "id": "inductor",
+    "name": "Inductor",
+    "short": "Stores energy in a magnetic field when current passes through it.",
+    "image": "/images/inductor.jpeg",
+    "symbol": "/images/inductor_symbol.jpeg",
+    "working": "An inductor resists changes in current and stores energy in its magnetic field, opposing rapid current changes.",
+    "applications": ["Filters", "Transformers", "Energy storage"],
+    "specs": ["Inductance in Henrys", "Current rating", "Core type"],
+    "quiz": [
+      {
+        "q": "What does an inductor store?",
+        "choices": ["Magnetic energy", "Electric energy", "Thermal energy", "Kinetic energy"],
+        "answer": "Magnetic energy"
+      },
+      {
+        "q": "The unit of inductance is:",
+        "choices": ["Henry", "Farad", "Ohm", "Tesla"],
+        "answer": "Henry"
+      }
+    ]
+  },
+  {
+    "id": "battery",
+    "name": "Battery",
+    "short": "Provides electrical energy through chemical reactions.",
+    "image": "/images/battery.jpeg",
+    "symbol": "/images/battery_symbol.jpeg",
+    "working": "A battery converts chemical energy to electrical energy using electrochemical cells connected in series or parallel.",
+    "applications": ["Power supply", "Portable electronics", "Backup systems"],
+    "specs": ["Voltage", "Capacity (mAh)", "Rechargeable type"],
+    "quiz": [
+      {
+        "q": "Battery converts which energy to electrical?",
+        "choices": ["Chemical", "Thermal", "Mechanical", "Light"],
+        "answer": "Chemical"
+      },
+      {
+        "q": "Unit of battery capacity is:",
+        "choices": ["mAh", "Volt", "Ampere", "Joule"],
+        "answer": "mAh"
+      }
+    ]
+  },
+  {
+    "id": "relay",
+    "name": "Relay",
+    "short": "Electromechanical switch controlled by an electric signal.",
+    "image": "/images/relay.jpeg",
+    "symbol": "/images/relay_symbol.jpeg",
+    "working": "A relay uses an electromagnet to open or close contacts, allowing low-power control of high-power circuits.",
+    "applications": ["Automation", "Motor control", "Protection circuits"],
+    "specs": ["Coil voltage", "Contact rating", "Switching time"],
+    "quiz": [
+      {
+        "q": "Relay is a type of:",
+        "choices": ["Electromechanical switch", "Resistor", "Amplifier", "Sensor"],
+        "answer": "Electromechanical switch"
+      },
+      {
+        "q": "Relay uses which principle?",
+        "choices": ["Electromagnetism", "Thermionics", "Piezoelectric", "Optics"],
+        "answer": "Electromagnetism"
+      }
+    ]
+  },
+  {
+    "id": "transformer",
+    "name": "Transformer",
+    "short": "Transfers electrical energy between circuits using electromagnetic induction.",
+    "image": "/images/transformer.jpeg",
+    "symbol": "/images/transformer_symbol.jpeg",
+    "working": "A transformer steps up or down AC voltage through magnetic induction between its primary and secondary coils.",
+    "applications": ["Power transmission", "Voltage conversion", "Isolation"],
+    "specs": ["Turns ratio", "Core material", "Power rating"],
+    "quiz": [
+      {
+        "q": "Transformer works on which current?",
+        "choices": ["AC", "DC", "Both", "Static current"],
+        "answer": "AC"
+      },
+      {
+        "q": "Transformer works on the principle of:",
+        "choices": ["Electromagnetic induction", "Electrostatics", "Magnetostatics", "Photovoltaic effect"],
+        "answer": "Electromagnetic induction"
+      }
+    ]
+  },
+  {
+    "id": "potentiometer",
+    "name": "Potentiometer",
+    "short": "Variable resistor used to adjust voltage or signal level.",
+    "image": "/images/Potentiometer.jpeg",
+    "symbol": "/images/potentiometer_symbol.jpeg",
+    "working": "It works by sliding or rotating a contact along a resistive element to vary resistance and output voltage.",
+    "applications": ["Volume control", "Calibration", "Sensor circuits"],
+    "specs": ["Resistance range", "Type (rotary/linear)", "Power rating"],
+    "quiz": [
+      {
+        "q": "A potentiometer is used to:",
+        "choices": ["Adjust voltage", "Store charge", "Rectify current", "Amplify signal"],
+        "answer": "Adjust voltage"
+      },
+      {
+        "q": "Potentiometer is a type of:",
+        "choices": ["Variable resistor", "Capacitor", "Transistor", "Sensor"],
+        "answer": "Variable resistor"
+      }
+    ]
+  },
+  {
+    "id": "switch",
+    "name": "Switch",
+    "short": "Manually opens or closes an electrical circuit.",
+    "image": "/images/Switch.jpeg",
+    "symbol": "/images/switch_symbol.jpeg",
+    "working": "A switch interrupts or completes the path for current, controlling the circuit manually or automatically.",
+    "applications": ["Lighting control", "Power systems", "Circuit isolation"],
+    "specs": ["Contact type (SPST/SPDT)", "Voltage rating", "Current rating"],
+    "quiz": [
+      {
+        "q": "Switch is used to:",
+        "choices": ["Open or close a circuit", "Store energy", "Increase resistance", "Generate current"],
+        "answer": "Open or close a circuit"
+      },
+      {
+        "q": "SPST stands for:",
+        "choices": ["Single Pole Single Throw", "Single Pole Switch Type", "Single Phase Switch Transformer", "Simple Pole Signal Transmitter"],
+        "answer": "Single Pole Single Throw"
+      }
+    ]
+  },
+  {
+    "id": "fuse",
+    "name": "Fuse",
+    "short": "Protects circuits from overcurrent by melting its wire.",
+    "image": "/images/Fuse.jpeg",
+    "symbol": "/images/fuse_symbol.jpeg",
+    "working": "A fuse contains a metal wire that melts when excessive current flows, breaking the circuit and preventing damage.",
+    "applications": ["Overcurrent protection", "Safety devices", "Electrical systems"],
+    "specs": ["Current rating", "Voltage rating", "Response time"],
+    "quiz": [
+      {
+        "q": "Fuse protects circuits from:",
+        "choices": ["Overcurrent", "Voltage drop", "Heat", "Magnetic field"],
+        "answer": "Overcurrent"
+      },
+      {
+        "q": "Fuse element is made of:",
+        "choices": ["Tin-lead alloy", "Iron", "Copper", "Carbon"],
+        "answer": "Tin-lead alloy"
+      }
+    ]
+  },
+  {
+    "id": "buzzer",
+    "name": "Buzzer",
+    "short": "Produces sound when voltage is applied.",
+    "image": "/images/Buzzer.jpeg",
+    "symbol": "/images/buzzer_symbol.jpeg",
+    "working": "A buzzer converts electrical energy to sound using electromagnetic or piezoelectric mechanisms.",
+    "applications": ["Alarms", "Timers", "Indicators"],
+    "specs": ["Operating voltage", "Sound level (dB)", "Type (piezo/electromagnetic)"],
+    "quiz": [
+      {
+        "q": "Buzzer converts electrical energy into:",
+        "choices": ["Sound", "Light", "Heat", "Vibration"],
+        "answer": "Sound"
+      },
+      {
+        "q": "Piezo buzzers use:",
+        "choices": ["Piezoelectric effect", "Electromagnetic induction", "Thermal expansion", "Chemical reaction"],
+        "answer": "Piezoelectric effect"
+      }
+    ]
+  },
+  {
+    "id": "microcontroller",
+    "name": "Microcontroller",
+    "short": "Small computer on a single IC with CPU, memory, and I/O.",
+    "image": "/images/microcontroler.jpeg",
+    "symbol": "/images/microcontroller_symbol.jpeg",
+    "working": "A microcontroller executes programmed instructions to control other devices through digital and analog I/O pins.",
+    "applications": ["Embedded systems", "IoT devices", "Automation"],
+    "specs": ["Clock speed", "Flash memory", "GPIO count"],
+    "quiz": [
+      {
+        "q": "Microcontroller contains:",
+        "choices": ["CPU, Memory, I/O ports", "Only CPU", "Only Memory", "Display unit"],
+        "answer": "CPU, Memory, I/O ports"
+      },
+      {
+        "q": "Arduino is an example of:",
+        "choices": ["Microcontroller board", "Microprocessor", "Sensor", "Relay"],
+        "answer": "Microcontroller board"
+      }
+    ]
+  },
+
+  {
+    "id": "microprocessor",
+    "name": "Microprocessor",
+    "short": "Central processing unit on a single chip.",
+    "image": "/images/microprossor.jpeg",
+    "symbol": "/images/microprocessor_symbol.jpeg",
+    "working": "A microprocessor performs arithmetic and logic operations on data fetched from memory to execute programs.",
+    "applications": ["Computers", "Control systems", "Signal processing"],
+    "specs": ["Clock speed", "Word size", "Instruction set"],
+    "quiz": [
+      {
+        "q": "Microprocessor is the brain of:",
+        "choices": ["Computer", "Resistor", "Relay", "Capacitor"],
+        "answer": "Computer"
+      },
+      {
+        "q": "Microprocessor mainly performs:",
+        "choices": ["Calculation and control", "Storage", "Light emission", "Magnetic induction"],
+        "answer": "Calculation and control"
+      }
+    ]
+  },
+  {
+    "id": "opamp",
+    "name": "Operational Amplifier (Op-Amp)",
+    "short": "Amplifies voltage difference between two inputs.",
+    "image": "/images/optrational amplifier.jpeg",
+    "symbol": "/images/opamp_symbol.jpeg",
+    "working": "An Op-Amp produces an output voltage proportional to the difference between its inverting and non-inverting inputs.",
+    "applications": ["Signal amplification", "Filters", "Comparators"],
+    "specs": ["Input impedance", "Gain", "Bandwidth"],
+    "quiz": [
+      {
+        "q": "Op-amp amplifies:",
+        "choices": ["Voltage difference", "Current", "Power", "Light"],
+        "answer": "Voltage difference"
+      },
+      {
+        "q": "Op-amp has how many main inputs?",
+        "choices": ["2", "3", "4", "1"],
+        "answer": "2"
+      }
+    ]
+  },
+  {
+    "id": "ldr",
+    "name": "Light Dependent Resistor (LDR)",
+    "short": "Resistance decreases as light intensity increases.",
+    "image": "/images/light dependent.jpeg",
+    "symbol": "/images/ldr_symbol.jpeg",
+    "working": "An LDR changes resistance with light exposure. Brighter light → lower resistance.",
+    "applications": ["Automatic lighting", "Light meters", "Security systems"],
+    "specs": ["Resistance range", "Light sensitivity", "Response time"],
+    "quiz": [
+      {
+        "q": "LDR stands for:",
+        "choices": ["Light Dependent Resistor", "Low Dynamic Resistor", "Linear Device Resistor", "Light Density Reader"],
+        "answer": "Light Dependent Resistor"
+      },
+      {
+        "q": "LDR resistance decreases when:",
+        "choices": ["Light increases", "Light decreases", "Temperature rises", "Voltage drops"],
+        "answer": "Light increases"
+      }
+    ]
+  },
+  {
+    "id": "thermistor",
+    "name": "Thermistor",
+    "short": "Temperature-dependent resistor.",
+    "image": "/images/thermistor.jpeg",
+    "symbol": "/images/thermistor_symbol.jpeg",
+    "working": "A thermistor changes its resistance with temperature, used for sensing or compensation.",
+    "applications": ["Temperature sensors", "Protection circuits", "Battery management"],
+    "specs": ["NTC/PTC type", "Temperature range", "Resistance tolerance"],
+    "quiz": [
+      {
+        "q": "Thermistor works on change of:",
+        "choices": ["Temperature", "Voltage", "Light", "Current"],
+        "answer": "Temperature"
+      },
+      {
+        "q": "NTC thermistor resistance:",
+        "choices": ["Decreases with temperature", "Increases with temperature", "Remains constant", "Randomly changes"],
+        "answer": "Decreases with temperature"
+      }
+    ]
+  },
+  {
+    "id": "piezoelectric_sensor",
+    "name": "Piezoelectric Sensor",
+    "short": "Generates voltage when mechanical stress is applied.",
+    "image": "/images/Piezoelectric Sensor.jpeg",
+    "symbol": "/images/piezo_sensor_symbol.jpeg",
+    "working": "When mechanical pressure is applied, a piezo material produces an electric voltage.",
+    "applications": ["Vibration sensing", "Knock sensors", "Ultrasound"],
+    "specs": ["Sensitivity", "Operating range", "Response time"],
+    "quiz": [
+      {
+        "q": "Piezo sensor converts:",
+        "choices": ["Mechanical to electrical", "Electrical to mechanical", "Light to electrical", "Thermal to electrical"],
+        "answer": "Mechanical to electrical"
+      },
+      {
+        "q": "Piezoelectric effect is the basis for:",
+        "choices": ["Sensors and buzzers", "Relays", "Transformers", "Batteries"],
+        "answer": "Sensors and buzzers"
+      }
+    ]
+  },
+  {
+    "id": "ir_sensor",
+    "name": "Infrared (IR) Sensor",
+    "short": "Detects infrared light emitted or reflected by objects.",
+    "image": "/images/Infrared (IR) Sensor.jpeg",
+    "symbol": "/images/ir_sensor_symbol.jpeg",
+    "working": "IR sensors detect infrared radiation using photodiodes or phototransistors to sense presence or motion.",
+    "applications": ["Object detection", "Remote control", "Proximity sensing"],
+    "specs": ["Range", "Wavelength sensitivity", "Response speed"],
+    "quiz": [
+      {
+        "q": "IR sensor detects:",
+        "choices": ["Infrared light", "Visible light", "Ultraviolet light", "Sound waves"],
+        "answer": "Infrared light"
+      },
+      {
+        "q": "IR sensors are used in:",
+        "choices": ["Remotes", "Motors", "Relays", "Transformers"],
+        "answer": "Remotes"
+      }
+    ]
+  },
+  {
+    "id": "ultrasonic_sensor",
+    "name": "Ultrasonic Sensor",
+    "short": "Measures distance using ultrasonic waves.",
+    "image": "/images/Ultrasonic Sensor.jpeg",
+    "symbol": "/images/ultrasonic_sensor_symbol.jpeg",
+    "working": "It emits ultrasonic waves and measures the time taken for the echo to return, calculating distance.",
+    "applications": ["Distance measurement", "Obstacle detection", "Robotics"],
+    "specs": ["Range", "Frequency", "Response time"],
+    "quiz": [
+      {
+        "q": "Ultrasonic sensor works using:",
+        "choices": ["Sound waves", "Light waves", "Magnetic fields", "Radiation"],
+        "answer": "Sound waves"
+      },
+      {
+        "q": "Used in cars for:",
+        "choices": ["Parking sensors", "Engine control", "Lighting", "Sound system"],
+        "answer": "Parking sensors"
+      }
+    ]
+  },
+  {
+    "id": "speaker",
+    "name": "Speaker",
+    "short": "Converts electrical signals into sound waves.",
+    "image": "/images/Speaker.jpeg",
+    "symbol": "/images/Speaker_symbol.jpeg",
+    "working": "A speaker uses a diaphragm and magnetic coil that vibrate in response to current, producing sound.",
+    "applications": ["Audio systems", "Alarms", "Communication devices"],
+    "specs": ["Impedance", "Power rating", "Frequency response"],
+    "quiz": [
+      {
+        "q": "Speaker converts:",
+        "choices": ["Electrical to sound energy", "Sound to electrical", "Light to sound", "Magnetic to electrical"],
+        "answer": "Electrical to sound energy"
+      },
+      {
+        "q": "Speaker contains a:",
+        "choices": ["Magnet and coil", "Diode", "Resistor", "Capacitor"],
+        "answer": "Magnet and coil"
+      }
+    ]
+  },
+  {
+    "id": "motor",
+    "name": "DC Motor",
+    "short": "Converts electrical energy into mechanical motion.",
+    "image": "/images/DC Motor.jpeg",
+    "symbol": "/images/motor_symbol.jpeg",
+    "working": "When current passes through motor windings, magnetic fields interact to produce rotation.",
+    "applications": ["Fans", "Robotics", "Vehicles"],
+    "specs": ["Voltage rating", "Speed (RPM)", "Torque"],
+    "quiz": [
+      {
+        "q": "DC motor converts:",
+        "choices": ["Electrical to mechanical", "Mechanical to electrical", "Heat to motion", "Sound to motion"],
+        "answer": "Electrical to mechanical"
+      },
+      {
+        "q": "Motor speed is measured in:",
+        "choices": ["RPM", "Hz", "m/s", "Watt"],
+        "answer": "RPM"
+      }
+    ]
+  },
+  {
+    "id": "seven_segment_display",
+    "name": "Seven Segment Display",
+    "short": "Displays numerical digits using 7 LED segments.",
+    "image": "/images/Seven Segment Display.jpeg",
+    "symbol": "/images/seven_segment_symbol.jpeg",
+    "working": "Seven LEDs are arranged to display numbers by lighting specific segments based on binary input.",
+    "applications": ["Digital clocks", "Counters", "Meters"],
+    "specs": ["Common anode/cathode", "Voltage rating", "Segment current"],
+    "quiz": [
+      {
+        "q": "Seven segment display is made of:",
+        "choices": ["LEDs", "LCDs", "Resistors", "Transistors"],
+        "answer": "LEDs"
+      },
+      {
+        "q": "Used for displaying:",
+        "choices": ["Numbers", "Sound", "Voltage", "Resistance"],
+        "answer": "Numbers"
+      }
+    ]
+  }
+]
+
